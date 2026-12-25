@@ -247,7 +247,6 @@
 
 
 
-
 # Packets & Peers.
 
 > A field guide to the JavaScript networking layer — from raw packets to peer-to-peer apps.
