@@ -1,10 +1,10 @@
 # Packets & Peers.
 
-> A field guide to the JavaScript networking layer — from raw packets to peer-to-peer apps.
-
-[![Link check](https://github.com/drylikov/packets-and-peers/actions/workflows/ci.yml/badge.svg)](https://github.com/drylikov/packets-and-peers/actions/workflows/ci.yml)
+[![Link check](https://github.com/drylikov/packets-and-peers/actions/workflows/links.yml/badge.svg)](https://github.com/drylikov/packets-and-peers/actions/workflows/links.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+> A field guide to the JavaScript networking layer — from raw packets to peer-to-peer apps.
 
 Networking in JavaScript is more than `fetch`. This is a field guide to the layer underneath: peer discovery, DHTs, torrents, WebRTC, mDNS, and raw packet handling — libraries, apps, and protocol implementations written in JavaScript or TypeScript, for Node.js and the browser. 72 entries and counting.
 
