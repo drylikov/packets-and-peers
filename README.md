@@ -2,13 +2,13 @@
 
 > A field guide to the JavaScript networking layer — from raw packets to peer-to-peer apps.
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Link Check](https://github.com/drylikov/packets-and-peers/actions/workflows/links.yml/badge.svg)](https://github.com/drylikov/packets-and-peers/actions/workflows/links.yml)
-[![Last Commit](https://img.shields.io/github/last-commit/drylikov/packets-and-peers)](https://github.com/drylikov/packets-and-peers/commits/main)
-[![Stars](https://img.shields.io/github/stars/drylikov/packets-and-peers?style=social)](https://github.com/drylikov/packets-and-peers/stargazers)
+[[https://img.shields.io/badge/license-MIT-blue.svg]](./LICENSE)
+[[https://img.shields.io/badge/PRs-welcome-brightgreen.svg]](CONTRIBUTING.md)
+[[https://github.com/drylikov/packets-and-peers/actions/workflows/links.yml/badge.svg]](https://github.com/drylikov/packets-and-peers/actions/workflows/links.yml)
+[[https://img.shields.io/github/last-commit/drylikov/packets-and-peers]](https://github.com/drylikov/packets-and-peers/commits/main)
+[[https://img.shields.io/github/stars/drylikov/packets-and-peers?style=social]](https://github.com/drylikov/packets-and-peers/stargazers)
 
-Networking in JavaScript is more than `fetch`. This is a field guide to the layer underneath: peer discovery, DHTs, torrents, WebRTC, mDNS, and raw packet handling — libraries, apps, and protocol implementations written in JavaScript or TypeScript, for Node.js and the browser. 69 entries and counting.
+Networking in JavaScript is more than `fetch`. This is a field guide to the layer underneath: peer discovery, DHTs, torrents, WebRTC, mDNS, and raw packet handling — libraries, apps, and protocol implementations written in JavaScript or TypeScript, for Node.js and the browser. 72 entries and counting.
 
 Entries are grouped by the job you need done. A few classics rely on native bindings or other languages; those are marked inline. Legacy projects are kept when they shaped the ecosystem, with pointers to their modern successors. Every link is checked weekly by CI.
 
@@ -21,6 +21,7 @@ Entries are grouped by the job you need done. A few classics rely on native bind
 - [Discovery & Local Network](#discovery--local-network)
 - [Media & Casting](#media--casting)
 - [Packets & Transports](#packets--transports)
+- [WebTransport & HTTP/3](#webtransport--http3)
 - [Utilities](#utilities)
 - [Related Lists](#related-lists)
 
@@ -121,6 +122,14 @@ Byte-level encoders and decoders for DNS, IP, UDP, and uTP.
 - [ip-packet](https://github.com/mafintosh/ip-packet) - Encode and decode raw IP packets.
 - [udp-packet](https://www.npmjs.com/package/udp-packet) - Encode and decode raw UDP packets. (npm only — the GitHub repo was removed.)
 - [utp-native](https://github.com/mafintosh/utp-native) - uTP (Micro Transport Protocol): TCP-like reliability over UDP (native bindings).
+
+## WebTransport & HTTP/3
+
+Next-generation multiplexed streams, datagrams, and QUIC/HTTP/3 transport for Node.js and the browser.
+
+- [http3](https://github.com/currentspace/http3) - HTTP/3 server and client over QUIC/UDP with HTTP/2 fallback and WASM runtime.
+- [quico](https://github.com/colocohen/quico) - Pure JavaScript implementation of QUIC, HTTP/3, and WebTransport without native code.
+- [webtransport](https://github.com/fails-components/webtransport) - WebTransport client and server for Node.js with browser ponyfill/polyfill.
 
 ## Utilities
 
