@@ -1,4 +1,4 @@
-# Packets & Peers.
+# Packets & Peers
 
 [![Link check](https://github.com/drylikov/packets-and-peers/actions/workflows/links.yml/badge.svg)](https://github.com/drylikov/packets-and-peers/actions/workflows/links.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
