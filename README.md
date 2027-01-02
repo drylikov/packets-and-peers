@@ -3,6 +3,7 @@
 [![Link check](https://github.com/drylikov/packets-and-peers/actions/workflows/links.yml/badge.svg)](https://github.com/drylikov/packets-and-peers/actions/workflows/links.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+<a href="https://github.com/drylikov/NextGram/actions/workflows/ci.yml"><img src="https://github.com/drylikov/NextGram/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 
 > A field guide to the JavaScript networking layer — from raw packets to peer-to-peer apps.
 
